@@ -1,70 +1,71 @@
 # Collection of some of the work I've done.
 
-
 ANTHONY MORALES
-DevOps / Platform Engineer | Azure & GCP Infrastructure | Production Operations | Automation
-Fremont, CA 94539 | 346-297-9497 | amoraless@gmail.com | linkedin.com/in/anthony-morales-90a647110
+DEVOPS / PLATFORM ENGINEER | AZURE & GCP | INFRASTRUCTURE | AUTOMATION
+Fremont, CA |  346-297-9497 | amoraless@gmail.com | linkedin.com/in/anthony-morales-90a647110
 PROFESSIONAL SUMMARY
-DevOps / Platform Engineer with 15 + years of infrastructure experience across enterprise production, on-premises virtualization, and GCP/Azure cloud environments. Hands-on experience designing and supporting cloud/on-prem infrastructure with Terraform for healthcare AI/ML workloads, including Virtual Servers, Cloud Storage, BigQuery, IAM/RBAC, cloud security controls, and CI/CD automation. Strong production-operations background with 24x7 on-call experience, virtualized infrastructure, SAN storage, migrations, system performance, and controlled change management. Experienced with Python, Bash, PowerShell, Docker, Kubernetes, monitoring and analytics tools, and reusable infrastructure-as-code patterns.
+DevOps / Platform Engineer with 20+ years of enterprise IT and infrastructure experience spanning production operations, on-premises virtualization, and Azure/GCP cloud environments. Hands-on experience provisioning cloud infrastructure with Terraform, including Azure resource groups, virtual machines, storage accounts, and remote state using Azure Storage. Builds CI/CD workflows with GitHub Actions, Git, and YAML, and supports GCP infrastructure for healthcare AI/ML research workloads. Brings a strong operations foundation in 24x7 support, VMware/ESXi, SAN storage, disaster recovery, incident response, and controlled change management. Experienced with Python, Bash, PowerShell, Docker, Kubernetes environments, IAM/RBAC, and cross-functional technical leadership.
 
 CORE TECHNICAL SKILLS
-Cloud Platforms: Azure, GCP, AWS, VMWare
-Infrastructure as Code: Terraform/Modules, Ansible
-CI/CD & Automation: Azure DevOps Pipelines, GitHub Actions, Git, Python, Bash, PowerShell
-Production Operations: 24/7 on-call, incident response, infrastructure troubleshooting, system performance, disaster recovery, change management
-Monitoring & Analytics: Prometheus, Grafana, ELK, New Relic, Databricks
-Containers & Virtualization: Docker, Kubernetes, VMWare, ESXi
-Security & Governance: IAM, RBAC, Policies, Secrets, Firewall, Private Endpoints
-Data & Systems: BigQuery, SQL, Wintel, Linux, SAN
-
+Cloud & Platforms: Microsoft Azure, Google Cloud Platform (GCP), AWS (foundational/production exposure), VMware, Windows Server, Linux
+Infrastructure as Code: Terraform, Terraform modules/workspaces, Azure Storage remote state, Ansible
+CI/CD & Source Control: GitHub Actions, Azure DevOps Pipelines, Git, YAML, Jenkins (exposure), Cloud Build
+Containers & Virtualization: Docker, Kubernetes/GKE (workload/environment exposure), VMware vSphere, ESXi
+Automation & Scripting: PowerShell, Python, Bash
+Cloud Infrastructure & Security: Azure resource groups, VMs, storage accounts, VNets/subnets, private endpoints, IAM, RBAC, service accounts, firewall rules, secrets management
+Operations & Reliability: 24x7 on-call, incident response, troubleshooting, disaster recovery, capacity planning, change management, runbooks
+Monitoring & Data: Prometheus, Grafana, ELK, New Relic, Databricks, SQL, MySQL, MongoDB, BigQuery
+SELECTED AZURE PLATFORM & DEVOPS PROJECT EXPERIENCE
+Hands-on Projects | Azure, Terraform, Docker, GitHub Actions
+Selected technical work; presented separately from employment history.
+• Provisioned Azure infrastructure with Terraform, including resource groups, virtual machines, and storage accounts; used an Azure Storage backend for Terraform remote state.
+• Developed Terraform infrastructure code and maintained it in Git repositories; created YAML workflow definitions and implemented end-to-end GitHub Actions pipelines that trigger on repository changes and automate infrastructure deployment.
+• Built Docker images and containerized application workloads for hosting in Azure environments; worked with MySQL- and MongoDB-backed application workloads.
+• Used Azure DevOps Pipelines to support infrastructure deployment, automation, and application delivery workflows.
+• Applied consistent resource organization, environment configuration, access-management practices, and Infrastructure-as-Code patterns.
 PROFESSIONAL EXPERIENCE
-Facilities / Office Services — Freelance | Sep 2025 – October 2026 | Houston, Texas | On-site
-  • Provided independent nightly facilities & office-services support across two locations, maintaining consistent schedules & site operations.
-  • Used spreadsheets to track work dates, site assignments, and completed activities for accurate record-keeping.
-  • Continued professional development and active pursuit of DevOps/Cloud Engineering opportunities.
-  • Azure Storage backend for Terraform remote state, backend configuration from infrastructure resource definitions. 
-  
-DevOps / Platform Engineer (Contractor) | Mayo Clinic (via Medasource) | Rochester, MN | Aug 2021 – Mar 2024
-• Designed and supported scalable GCP cloud infrastructure using Terraform for AI/ML workloads, including LLM-based healthcare research systems.
-•  Configured and managed IAM permissions for users and service accounts across BigQuery, Compute Engine, and other cloud resources, applying RBAC and least-privilege principles.  
-•  Built reusable, version-controlled Terraform modules to standardize project provisioning and decommissioning, ensuring code consistency and reducing manual infrastructure configuration.
-•  Terraform configurations using variables, outputs, and existing-resource data sources to provision and manage resources. 
-•  Implemented and managed IAM role assignments for users and service accounts using Terraform, automating access provisioning and enforcing least-privilege security principles across cloud resources. 
-• Automated project provisioning at the folder level using Bash scripts, eliminating manual setup steps and accelerating environment creation across the organization.
-• Managed CI/CD workflows across Git and Azure DevOps Pipelines
-• Supported AI/ML tooling including Vertex AI, BigQuery ML, Jupyter Notebooks, PyTorch, and TensorFlow; supported QA for LLM compute environments.
-• Implemented cloud security and governance controls using firewall rules and IAM policy design across Azure/GCP.
-• Deployed and managed containerized applications on K8S and Docker and supported hybrid deployments.
-• Managed cloud governance and change management through ServiceNow to support controlled and auditable deployments.
-• Monitored infrastructure health and resource utilization across environments built and supported, proactively identifying and resolving issues before impact.
-
-Infrastructure / DevOps Engineer | Optum Technology / UnitedHealth Group | Houston, TX | Dec 2004 – Nov 2019
-• Built long-term technical trust over a 15-year tenure, progressing from enterprise server infrastructure to DevOps automation as the technology stack evolved.
-• Led ESXi server infrastructure projects on HP and Cisco hardware for high-volume virtual hosting and provided 24x7 on-call support.
-• Exercised full technical ownership over environment configuration and provisioning decisions, accelerating delivery timelines by eliminating dependency on cross-team sign-off.
-• Implemented enterprise VMware migrations using vMotion, DRS, and vSphere; managed SAN storage allocation and system performance.
-• Automated infrastructure provisioning with PowerShell, Terraform, Chef, and Puppet, including SQL database provisioning through Azure Catalog.
-• Applied Agile Scrum practices for infrastructure project delivery and mentored team members in VMware and Windows Server administration. 
-•  Participated in biannual disaster recovery (DR) exercises, validating failover procedures and recovery readiness across supported environments.
-
-System Administrator | Thomson Reuters | New York, NY | Mar 2004 – Sep 2004
-• Administered Novell NetWare OS and GroupWise Mail Server; provided global IT support and standardized Windows deployments.
-Desktop Migration Consultant | J.P. Morgan Chase | New York, NY | Jun 2003 – Feb 2004
-• Supported enterprise desktop migration projects and end-user accessibility during system transitions.
-
+Facilities / Office Services — Freelance | Sep 2025 – Jan 2026 Houston, TX
+• Provided independent nightly facilities and office-services support across two locations, maintaining consistent schedules and site operations.
+• Tracked work dates, site assignments, and completed activities in spreadsheets to support accurate recordkeeping.
+DevOps / Platform Engineer (Contractor) | Mayo Clinic | Aug 2021 – Mar 2024 Rochester, MN
+• Designed and supported GCP infrastructure using Terraform for healthcare AI/ML research workloads, including environments supporting LLM-related projects.
+• Built and maintained reusable, version-controlled Terraform modules to standardize project provisioning and decommissioning; used variables, outputs, workspaces, and data sources to manage resources consistently.
+• Configured IAM permissions and service-account access across BigQuery, Compute Engine, and other GCP resources, applying RBAC and least-privilege principles.
+• Automated project provisioning at the folder level with Bash scripts, reducing manual setup steps and accelerating environment creation.
+• Supported AI/ML tooling and research environments, including Vertex AI, BigQuery ML, Jupyter Notebooks, PyTorch, and TensorFlow; supported QA of GPU-enabled compute environments.
+• Supported CI/CD workflows using Git and Azure DevOps Pipelines.
+• Applied cloud security and governance controls, including firewall rules and IAM policy design; supported controlled changes through ServiceNow.
+• Worked with Docker and Kubernetes-based environments and supported containerized workloads.
+• Monitored infrastructure health and resource utilization, investigated issues, and collaborated with researchers and engineering teams.
+Infrastructure / DevOps Engineer | Optum Technology / UHG | Dec 2004 – Nov 2019 Houston, TX
+• Supported enterprise Windows and virtualized infrastructure across production environments, including 24x7 on-call support and incident troubleshooting.
+• Led and coordinated infrastructure work involving VMware ESXi on HP and Cisco hardware; supported high-volume virtual hosting environments.
+• Performed VMware migrations and administration using vMotion, DRS, and vSphere; managed SAN storage allocation and infrastructure performance.
+• Supported server provisioning, configuration, maintenance, patching, troubleshooting, and recovery across enterprise Windows environments.
+• Used PowerShell and enterprise automation/configuration tools, including Chef and Puppet, to support infrastructure operations.
+• Contributed to capacity planning and infrastructure expansion, coordinating compute, storage, network, and data-center resources.
+• Participated in twice-yearly disaster recovery exercises, validating failover procedures and recovery readiness.
+• Applied Agile/Scrum practices to infrastructure delivery and trained/mentored team members in VMware and Windows Server administration.
+System Administrator  | Thomson Reuters | Mar 2004 – Sep 2004 New York, NY
+• Administered Novell network operating systems and GroupWise Mail Server; provided global IT support and standardized Windows deployments.
+• Provisioned, configured, maintained, patched, and troubleshot enterprise Windows environments.
+Desktop Migration Consultant | J.P. Morgan Chase | Jun 2003 – Feb 2004 New York, NY
+• Supported enterprise desktop migration projects and end-user access during system transitions.
+• Deployed standardized Windows operating system images across an investment-banking user environment.
 PROFESSIONAL DEVELOPMENT
-• Apr 2024 – Aug 2025: Independent Cloud Study & Skills Development — completed coursework in Google SRE culture, Generative AI, and LLM fundamentals; continued hands-on development across Terraform, Docker/Kubernetes, and Azure/GCP services.
-• Sep 2025 – Jan 2026: Facilities / Office Services — maintained financial stability during a housing transition while keeping technical skills current through Terraform, CI/CD, and automation work.
-• Feb 2026 – Present: Active DevOps / Cloud Engineering Job Search — focused on DevOps, Platform Engineering, Cloud Engineering, and SRE roles; continued hands-on portfolio work with Terraform and CI/CD.
+• Apr 2024 – Aug 2025: Independent cloud study and skills development, including Google SRE culture, generative AI, LLM fundamentals, Terraform, Docker/Kubernetes, and Azure/GCP services.
+• Feb 2026 – Present: Continued technical development and active pursuit of DevOps, Platform Engineering, Cloud Engineering, and SRE opportunities; hands-on practice with Terraform, CI/CD, and cloud automation.
 
-CERTIFICATIONS & EDUCATION
+CERTIFICATIONS, TRAINING & EDUCATION
 • AWS Certified Cloud Practitioner
-• Developing a Google SRE Culture
-• Google AI Essentials Certificate
+• Google: Developing a Google SRE Culture
+• Google AI Essentials
 • Introduction to Large Language Models (LLMs)
 • Introduction to Generative AI
 • Introduction to Data Concepts
-• Agile/Scrum Trained
-• CS50 — Harvard University (Introduction to Computer Science)
-• PMI Member
-Languages: English (Native) • Spanish (Fluent) • Portuguese (Basic)
+• Agile/Scrum training
+• CS50 — Harvard University, Introduction to Computer Science
+• Project Management Institute (PMI) member
+LANGUAGES
+English (Native)  |  Spanish (Fluent)  |  Portuguese (Basic)
+
